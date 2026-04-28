@@ -1,6 +1,6 @@
-# video-studio-shope-ai
+# Affiliate AI Video Studio
 
-Alias proyek: **Affiliate AI Video Studio V2**
+Nama proyek: **Affiliate AI Video Studio V2**
 
 Starter web app gratis untuk workflow **Shopee Affiliate** dan **TikTok Affiliate**.
 
